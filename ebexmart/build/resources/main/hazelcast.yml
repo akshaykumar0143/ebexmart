@@ -1,0 +1,8 @@
+hazelcast:
+  instance-name: hazelcast-instance
+  map:
+    customerCache:
+      time-to-live-seconds: 600
+      eviction:
+        eviction-policy: LRU
+        max-size-policy: FREE_HEAP_SIZE
